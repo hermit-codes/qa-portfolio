@@ -163,3 +163,49 @@ All three acceptance criteria were satisfied.
 ### Defects
 
 No defects identified during this execution.
+
+---
+
+## TC-005 — Login with Locked-Out User
+
+| Field | Value |
+|---|---|
+| Execution Date | 2026-12-15 |
+| Test Case | [TC-005](../test-cases.md#tc-005--login-with-locked-out-user) |
+| Browser | Google Chrome |
+| Browser Version | Not recorded |
+| Operating System | Not recorded |
+| Execution Method | Manual |
+| Status | PASS |
+| Result Source | Learner-reported |
+
+### Expected Result
+
+The application denies authentication, keeps the
+user on the login page, and displays an error
+message indicating that the account is locked out.
+
+### Actual Result
+
+After attempting to log in with valid credentials
+for the locked-out account, a red error alert appeared.
+
+> Epic sadface: Sorry, this user has been locked out.
+
+Authentication was denied, and the user remained
+on the login page.
+
+### Evidence
+
+Written observations provided by the learner.
+No screenshot was provided.
+
+### Verdict Rationale
+
+The actual result matched the expected result.
+The application correctly enforced the account
+lockout restriction despite valid credentials.
+
+### Defects
+
+No defects identified during this execution.

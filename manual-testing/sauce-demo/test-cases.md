@@ -125,3 +125,35 @@ and keeps the user on the login page.
 The application denies authentication, keeps the
 user on the login page, and displays a validation
 message indicating that a password is required.
+
+---
+
+## TC-005 — Login with Locked-Out User
+
+| Field | Value |
+|---|---|
+| Test Case ID | TC-005 |
+| Application | Sauce Demo |
+| URL | https://www.saucedemo.com/ |
+| Feature | Authentication |
+| Test Type | Negative functional testing |
+| Execution Method | Manual |
+| Preconditions | User is logged out, login page is accessible, and both login fields are empty |
+
+### Test Data
+
+- Username: `locked_out_user`
+- Password: `secret_sauce`
+
+### Test Steps
+
+1. Navigate to the Sauce Demo login page.
+2. Enter the valid username.
+3. Enter the valid password.
+4. Click Login.
+
+### Expected Result
+
+The application denies authentication, keeps the
+user on the login page, and displays an error
+message indicating that the account is locked out.
