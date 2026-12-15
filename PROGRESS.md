@@ -11,6 +11,7 @@ Updated: 2026-12-15
 - [x] Default branch and clean working tree verified
 - [x] 01.2 — Establish QA portfolio
 - [x] 01.3 — Record and verify TC-001 documentation
+- [x] 01.4 — Commit, push, and verify remote publication
 
 ## Verified Environment
 
@@ -23,7 +24,7 @@ Updated: 2026-12-15
 
 ## Current Activity
 
-01.4 — Commit and push.
+02 — Manual authentication testing and TAU foundations.
 
 ## Test Execution Status
 
@@ -41,6 +42,9 @@ Terminal output confirmed tool versions, GitHub
 authentication, repository creation, SSH cloning,
 public visibility, and MIT licensing.
 
+Verified portfolio publication: commit `fbfe592`.
+Local and remote commit hashes matched.
+
 ## Next Action
 
-Review staged changes, commit, push, and verify remote publication.
+Execute TC-002 — Incorrect password. Resume TAU from actual course progress.
