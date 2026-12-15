@@ -35,3 +35,42 @@ No screenshot was captured or provided.
 ### Defects
 
 No defects identified during this execution.
+
+---
+
+## TC-002 — Login with Incorrect Password
+
+| Field | Value |
+|---|---|
+| Execution Date | 2026-12-15 |
+| Test Case | [TC-002](../test-cases.md#tc-002--login-with-incorrect-password) |
+| Browser | Google Chrome |
+| Browser Version | Not recorded |
+| Operating System | Not recorded |
+| Execution Method | Manual |
+| Status | PASS |
+| Result Source | Learner-reported |
+
+### Expected Result
+
+Authentication is denied, an appropriate error message
+is displayed, and the user remains on the login page.
+
+### Actual Result
+
+Authentication was denied. A red error alert appeared
+on the login page with the following message:
+
+> Epic sadface: Username and password do not match any user in this service
+
+The username field, password field, and Login button
+remained visible.
+
+### Evidence
+
+Written observations provided by the learner.
+No screenshot was provided.
+
+### Defects
+
+No defects identified during this execution.

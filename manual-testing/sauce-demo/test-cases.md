@@ -30,3 +30,34 @@ Public demonstration credentials:
 
 The user is successfully authenticated and
 redirected to the inventory page.
+
+---
+
+## TC-002 — Login with Incorrect Password
+
+| Field | Value |
+|---|---|
+| Test Case ID | TC-002 |
+| Application | Sauce Demo |
+| URL | https://www.saucedemo.com/ |
+| Feature | Authentication |
+| Test Type | Negative functional testing |
+| Execution Method | Manual |
+| Preconditions | User is logged out and the login page is accessible |
+
+### Test Data
+
+- Username: `standard_user`
+- Password: `wrong_password`
+
+### Test Steps
+
+1. Navigate to the Sauce Demo login page.
+2. Enter the valid username.
+3. Enter an incorrect password.
+4. Click Login.
+
+### Expected Result
+
+Authentication is denied, an appropriate error message
+is displayed, and the user remains on the login page.

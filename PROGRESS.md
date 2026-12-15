@@ -29,7 +29,8 @@ Updated: 2026-12-15
 ## Test Execution Status
 
 - TC-001: PASS (learner-reported; documentation verified)
-- TC-002: NOT RUN
+- TC-002: PASS (learner-reported; documentation verified)
+- TC-003: NOT RUN
 
 ## Credentials
 
@@ -47,4 +48,4 @@ Local and remote commit hashes matched.
 
 ## Next Action
 
-Execute TC-002 — Incorrect password. Resume TAU from actual course progress.
+Publish TC-002 documentation, then execute TC-003 — Empty username. Resume TAU from actual course progress.
