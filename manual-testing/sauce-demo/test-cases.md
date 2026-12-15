@@ -93,3 +93,35 @@ is displayed, and the user remains on the login page.
 The application displays a message indicating that
 the username is required, denies authentication,
 and keeps the user on the login page.
+
+---
+
+## TC-004 — Login with Empty Password
+
+| Field | Value |
+|---|---|
+| Test Case ID | TC-004 |
+| Application | Sauce Demo |
+| URL | https://www.saucedemo.com/ |
+| Feature | Authentication |
+| Test Type | Negative functional testing |
+| Execution Method | Manual |
+| Preconditions | User is logged out, login page is accessible, and both login fields are empty |
+
+### Test Data
+
+- Username: `standard_user`
+- Password: Empty
+
+### Test Steps
+
+1. Navigate to the Sauce Demo login page.
+2. Enter the valid username.
+3. Leave the password field empty.
+4. Click Login.
+
+### Expected Result
+
+The application denies authentication, keeps the
+user on the login page, and displays a validation
+message indicating that a password is required.

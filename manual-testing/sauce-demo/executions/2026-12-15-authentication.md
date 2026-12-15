@@ -117,3 +117,49 @@ Authentication was correctly denied.
 ### Defects
 
 No defects identified during this execution.
+
+---
+
+## TC-004 — Login with Empty Password
+
+| Field | Value |
+|---|---|
+| Execution Date | 2026-12-15 |
+| Test Case | [TC-004](../test-cases.md#tc-004--login-with-empty-password) |
+| Browser | Google Chrome |
+| Browser Version | Not recorded |
+| Operating System | Not recorded |
+| Execution Method | Manual |
+| Status | PASS |
+| Result Source | Learner-reported |
+
+### Expected Result
+
+Authentication is denied, the user remains on
+the login page, and a required password validation
+message is displayed.
+
+### Actual Result
+
+After clicking Login with a valid username and
+an empty password, a red validation alert appeared
+beneath the password input.
+
+> Epic sadface: Password is required
+
+Authentication was denied, and the user remained
+on the login page.
+
+### Evidence
+
+Written observations provided by the learner.
+No screenshot was provided.
+
+### Verdict Rationale
+
+The actual result matched the expected result.
+All three acceptance criteria were satisfied.
+
+### Defects
+
+No defects identified during this execution.

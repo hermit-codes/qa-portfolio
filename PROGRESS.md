@@ -31,7 +31,8 @@ Updated: 2026-12-15
 - TC-001: PASS (learner-reported; documentation verified)
 - TC-002: PASS (learner-reported; documentation verified)
 - TC-003: PASS (learner-reported; documentation verified)
-- TC-004: NOT RUN
+- TC-004: PASS (learner-reported; documentation verified)
+- TC-005: NOT RUN
 
 ## Credentials
 
@@ -49,4 +50,4 @@ Local and remote commit hashes matched.
 
 ## Next Action
 
-Publish TC-003 documentation, then execute TC-004 — Empty password. Resume TAU from actual course progress.
+Publish TC-004 documentation, then design TC-005 — Locked-out user. Resume TAU from actual course progress.
