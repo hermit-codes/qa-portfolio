@@ -61,3 +61,35 @@ redirected to the inventory page.
 
 Authentication is denied, an appropriate error message
 is displayed, and the user remains on the login page.
+
+---
+
+## TC-003 — Login with Empty Username
+
+| Field | Value |
+|---|---|
+| Test Case ID | TC-003 |
+| Application | Sauce Demo |
+| URL | https://www.saucedemo.com/ |
+| Feature | Authentication |
+| Test Type | Negative functional testing |
+| Execution Method | Manual |
+| Preconditions | User is logged out and the login page is accessible |
+
+### Test Data
+
+- Username: Empty
+- Password: `secret_sauce`
+
+### Test Steps
+
+1. Navigate to the Sauce Demo login page.
+2. Leave the username field empty.
+3. Enter the valid password.
+4. Click Login.
+
+### Expected Result
+
+The application displays a message indicating that
+the username is required, denies authentication,
+and keeps the user on the login page.

@@ -74,3 +74,46 @@ No screenshot was provided.
 ### Defects
 
 No defects identified during this execution.
+
+---
+
+## TC-003 — Login with Empty Username
+
+| Field | Value |
+|---|---|
+| Execution Date | 2026-12-15 |
+| Test Case | [TC-003](../test-cases.md#tc-003--login-with-empty-username) |
+| Browser | Not confirmed |
+| Browser Version | Not recorded |
+| Operating System | Not recorded |
+| Execution Method | Manual |
+| Status | PASS |
+| Result Source | Learner-reported |
+
+### Expected Result
+
+The application displays a required username
+validation message, denies authentication,
+and keeps the user on the login page.
+
+### Actual Result
+
+The user remained on the login page and was denied
+access. An error message appeared beneath the
+password input.
+
+> Epic sadface: Username is required
+
+### Evidence
+
+Written observations provided by the learner.
+No screenshot was provided.
+
+### Verdict Rationale
+
+All expected outcomes were satisfied.
+Authentication was correctly denied.
+
+### Defects
+
+No defects identified during this execution.
