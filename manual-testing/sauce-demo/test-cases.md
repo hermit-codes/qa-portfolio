@@ -157,3 +157,43 @@ message indicating that a password is required.
 The application denies authentication, keeps the
 user on the login page, and displays an error
 message indicating that the account is locked out.
+
+---
+
+## TC-006 — Logout and Session Validation
+
+| Field | Value |
+|---|---|
+| Test Case ID | TC-006 |
+| Application | Sauce Demo |
+| URL | https://www.saucedemo.com/ |
+| Feature | Authentication |
+| Test Type | Functional testing |
+| Test Technique | State transition testing |
+| Execution Method | Manual |
+| Preconditions | User is authenticated and the inventory page is accessible |
+
+### Test Data
+
+- Username: `standard_user`
+- Password: `secret_sauce`
+- Protected page: https://www.saucedemo.com/inventory.html
+
+### Test Setup
+
+Log in using valid demonstration credentials.
+
+### Test Steps
+
+1. Open the navigation menu on the inventory page.
+2. Click Logout.
+3. Verify that the login page is displayed.
+4. Navigate directly to the protected inventory URL.
+5. Observe whether access is granted or denied.
+
+### Expected Result
+
+The application returns the user to the login page
+after logout. Subsequent attempts to access the
+protected inventory page without authentication
+are denied.

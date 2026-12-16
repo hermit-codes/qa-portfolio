@@ -1,6 +1,6 @@
 # QA Progress
 
-Updated: 2026-12-15
+Updated: 2026-12-16
 
 ## Completed Activities
 
@@ -33,7 +33,7 @@ Updated: 2026-12-15
 - TC-003: PASS (learner-reported; documentation verified)
 - TC-004: PASS (learner-reported; documentation verified)
 - TC-005: PASS (learner-reported; documentation verified)
-- TC-006: NOT RUN
+- TC-006: PASS (learner-reported; documentation verified)
 
 ## Credentials
 
@@ -51,6 +51,6 @@ Local and remote commit hashes matched.
 
 ## Next Action
 
-Publish TC-005 documentation.
-TC-006 — Logout is pending.
+Publish TC-006 documentation.
+Prepare the authentication test summary.
 Resume TAU from actual course progress.
