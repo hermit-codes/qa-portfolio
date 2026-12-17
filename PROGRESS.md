@@ -1,6 +1,6 @@
 # QA Progress
 
-Updated: 2026-12-16
+Updated: 2026-12-17
 
 ## Completed Activities
 
@@ -51,6 +51,5 @@ Local and remote commit hashes matched.
 
 ## Next Action
 
-Publish TC-006 documentation.
-Prepare the authentication test summary.
-Resume TAU from actual course progress.
+Publish the reviewed authentication test summary.
+After publication, resume Step 02.1 — TAU foundation course from actual course progress.
