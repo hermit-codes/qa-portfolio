@@ -13,6 +13,11 @@ Updated: 2026-12-17
 - [x] 01.3 — Record and verify TC-001 documentation
 - [x] 01.4 — Commit, push, and verify remote publication
 
+- [x] 02.1 — TAU foundation course completed
+- [x] 02.3 — Authentication suite and summary published
+- [x] Step 02 completed under revised requirements
+- [ ] 03 — Practical test design and defect reporting
+
 ## Verified Environment
 
 - Git: 2.53.0
@@ -24,7 +29,7 @@ Updated: 2026-12-17
 
 ## Current Activity
 
-02 — Manual authentication testing and TAU foundations.
+03 — Test design, exploratory testing and defect reporting.
 
 ## Test Execution Status
 
@@ -34,11 +39,13 @@ Updated: 2026-12-17
 - TC-004: PASS (learner-reported; documentation verified)
 - TC-005: PASS (learner-reported; documentation verified)
 - TC-006: PASS (learner-reported; documentation verified)
+- TC-007: PASS (learner-reported; numerical evidence reviewed)
 
 ## Credentials
 
-- TAU foundation course: progress not confirmed
-- ISTQB CTFL: not certified; study progress not confirmed
+- TAU foundation course: completed; certificate earned 2026-12-17; recorded in certifications.md
+- ISTQB CTFL: deferred by learner choice; not certified
+- LinkedIn credential publication: deferred
 
 ## Evidence
 
@@ -51,5 +58,4 @@ Local and remote commit hashes matched.
 
 ## Next Action
 
-Publish the reviewed authentication test summary.
-After publication, resume Step 02.1 — TAU foundation course from actual course progress.
+Design and execute TC-008 — Add product to shopping cart.

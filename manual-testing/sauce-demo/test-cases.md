@@ -197,3 +197,35 @@ The application returns the user to the login page
 after logout. Subsequent attempts to access the
 protected inventory page without authentication
 are denied.
+
+---
+
+## TC-007 — Inventory Sorting by Price (Low to High)
+
+| Field | Value |
+|---|---|
+| Test Case ID | TC-007 |
+| Application | Sauce Demo |
+| Feature | Inventory sorting |
+| Test Type | Functional |
+| Execution Method | Manual |
+| Preconditions | User authenticated; multiple products displayed |
+
+### Test Data
+
+- Username: `standard_user`
+- Password: `secret_sauce`
+
+### Test Steps
+
+1. Observe the displayed products and prices.
+2. Open the product sorting dropdown.
+3. Select Price (low to high).
+4. Record all displayed prices in their resulting order.
+5. Verify ascending numerical price order.
+6. Verify that no products are missing or duplicated.
+
+### Expected Result
+
+All products are displayed in ascending numerical
+price order, with no missing or duplicated products.

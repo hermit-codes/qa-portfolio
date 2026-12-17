@@ -2,8 +2,8 @@
 
 **Career targets:** Junior QA Analyst, Software Tester, Junior Selenium QA Test Engineer, Junior QA Automation Engineer\
 **Primary stack:** Python, Selenium WebDriver 4, pytest, Postman, SQL, Git, GitHub Actions\
-**Learning method:** Test Automation University (TAU), ISTQB CTFL, practical QA, AI-assisted development\
-**Status as of 2026-12-15:** Step 01 completed; Step 02 next; TC-001 executed and passed (learner-reported); TC-002 not executed.\
+**Learning method:** Test Automation University (TAU), practical QA, AI-assisted development\
+**Status as of 2026-12-17:** Steps 01–02 completed under revised requirements; Step 03 current; TC-007 passed.\
 **GitHub:** `hermit-codes` | **Local workspace:** `~/projects` (verify before use)
 
 ## How to use this roadmap
@@ -12,13 +12,13 @@ This file is the source of truth for our ChatGPT Project. Follow the numbered st
 
 For each step: explain the immediate objective, give one practical action, review my actual evidence, help with mistakes, and identify the next action. Do not mark steps complete based on plans, generated code or unexecuted tests. Keep the progress record in `qa-portfolio/PROGRESS.md`; commit meaningful verified changes. When a chat ends, provide the exact next checkpoint and any relevant file paths. Keep personal information, credentials, private exam results and health details out of public repositories.
 
-**Order:** establish portfolio → learn and test manually → automate existing tests → build the first automation framework → build and test QualityDesk → API/SQL → CI and professional workflows → certification and employment → broader projects. ISTQB study and TAU certificates run alongside practical work; job applications and appropriate open-source contributions can begin earlier. Do not wait to build every app or finish all TAU tracks.
+**Order:** establish portfolio → learn and test manually → automate existing tests → build the first automation framework → build and test QualityDesk → API/SQL → CI and professional workflows → certification and employment → broader projects. TAU certificates accompany practical work; ISTQB is deferred and optional; job applications and appropriate open-source contributions can begin earlier. Do not wait to build every app or finish all TAU tracks.
 
 ## Progress checklist
 
 - [x] 01 — Establish the QA portfolio and preserve TC-001
-- [ ] 02 — Manual authentication testing and TAU foundations (current)
-- [ ] 03 — Test design, exploratory testing and defect reporting
+- [x] 02 — Manual authentication testing and TAU foundations
+- [ ] 03 — Test design, exploratory testing and defect reporting (current)
 - [ ] 04 — QA automation environment and Python for testing
 - [ ] 05 — pytest fundamentals
 - [ ] 06 — Selenium browser automation
@@ -27,7 +27,7 @@ For each step: explain the immediate objective, give one practical action, revie
 - [ ] 09 — API testing with Postman and Python
 - [ ] 10 — SQL and database validation
 - [ ] 11 — CI/CD, Jira, Agile and release validation
-- [ ] 12 — ISTQB CTFL certification preparation and exam
+- [ ] 12 — ISTQB CTFL certification (deferred; optional)
 - [ ] 13 — Open-source contributions and job applications
 - [ ] 14 — Advanced testing, remaining TAU tracks and applications
 
@@ -108,7 +108,7 @@ No defects found in this particular execution does not mean the whole applicatio
 
 **02.1 TAU:** [Setting a Foundation for Successful Test Automation](https://testautomationu.applitools.com/setting-a-foundation-for-successful-test-automation/). Continue from actual course progress; it is an automation strategy course, not a complete manual QA course. Complete its required quizzes and obtain the issued certificate if available. Apply one concept at a time. See the certificate workflow below.
 
-**02.2 ISTQB:** [Official CTFL v4.0 syllabus and sample exams](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/). Study Chapter 1 (Fundamentals of Testing) in small sections alongside the tests. Learn test objectives, testing vs debugging, QA vs testing, errors/defects/failures, testing principles and traceability.
+**02.2 ISTQB:** Deferred by learner choice. Develop fundamental testing skills through practical experience.
 
 **02.3 Execute one test at a time** on Sauce Demo. Define expected behavior before execution. Reset to a known state between cases. Record actual results, browser and version where practical, date and status (Pass/Fail/Blocked/Not run). Only mark cases passed from actual observations.
 
@@ -123,11 +123,11 @@ No defects found in this particular execution does not mean the whole applicatio
 
 Next activity after Step 01: TC-002 using `standard_user` and `wrong_password`; copy exact error if shown. Discuss why a negative test can pass. Test the rest sequentially; do not prefill outcomes.
 
-**Exit checkpoint:** authentication suite and execution report published; foundation course status and credential recorded accurately; ISTQB Chapter 1 applied in practice.
+**Exit checkpoint:** authentication suite and execution report published; foundation course status and credential recorded accurately; ISTQB study deferred.
 
 ## 03 — Test design, exploratory testing and defect reporting
 
-**03.1** Read CTFL Chapter 2 (testing in the SDLC), Chapter 3 (static testing), and relevant Chapter 4 sections (test analysis/design). Practice reviewing ambiguous requirements and designing expected results independent of implementation.
+**03.1** Practice reviewing ambiguous requirements and designing expected results independent of implementation. Learn test design techniques through practical application.
 
 **03.2** Extend Sauce Demo coverage: inventory, sorting, cart and checkout. Use equivalence partitioning, boundary values, decision tables, state transitions, smoke/regression testing and a risk-based exploratory charter. Where no documented requirement exists, label your expected behavior as an assumption or question. Test another authorized practice app such as [The Internet](https://the-internet.herokuapp.com/) to gain experience with unfamiliar interfaces.
 
@@ -224,13 +224,13 @@ Resource: [SQLBolt](https://sqlbolt.com/) plus SQLite documentation. Learn SELEC
 
 ## 11 — CI/CD, Jira, Agile and release validation
 
-Study CTFL Chapters 5 (managing test activities) and 6 (test tools). TAU: [Test Automation in DevOps](https://testautomationu.applitools.com/test-automation-in-devops/index.html) when ready. Add GitHub Actions to run deterministic tests on push/PR, publish reports/screenshots on failures, and document actual pipeline results. Learn Jenkins concepts later; no requirement to run a large server. Practice issue lifecycle, acceptance criteria, risk/priority, backlog and simple sprint/review/retrospective workflow. Use GitHub Issues and optionally a Jira practice workspace; distinguish personal simulated workflow from commercial experience. Review security, reliability, accessibility and basic performance risks before release. Use branches and PRs for meaningful changes and Conventional Commits.
+Learn test management and test tools through practical workflows. TAU: [Test Automation in DevOps](https://testautomationu.applitools.com/test-automation-in-devops/index.html) when ready. Add GitHub Actions to run deterministic tests on push/PR, publish reports/screenshots on failures, and document actual pipeline results. Learn Jenkins concepts later; no requirement to run a large server. Practice issue lifecycle, acceptance criteria, risk/priority, backlog and simple sprint/review/retrospective workflow. Use GitHub Issues and optionally a Jira practice workspace; distinguish personal simulated workflow from commercial experience. Review security, reliability, accessibility and basic performance risks before release. Use branches and PRs for meaningful changes and Conventional Commits.
 
 **Exit checkpoint:** green repeatable CI on controlled tests, one investigated failure, a documented release assessment and a practical issue lifecycle example.
 
-## 12 — ISTQB Foundation certification
+## 12 — ISTQB Foundation certification (optional and deferred)
 
-Prepare throughout Steps 02–11. Official [CTFL v4.0 page](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/) provides syllabus (v4.0.1 at review), sample questions and exam information. Study all six chapters, including techniques/learning objectives not covered by practical projects. Use official sample exams, explain missed answers and revisit weak topics. Avoid exam dumps or assistance on a live exam. Standard exam: 40 questions, 26 correct to pass (65%), 60 minutes; verify current rules/provider before booking. Personal readiness target: consistent 80%+ on fresh practice sets, not an official requirement. Confirm fees, provider, identity requirements and any accommodations before payment. Self-study is valid preparation. Register when ready; certification is earned only after passing the official exam. If unsuccessful, review gaps without restarting the whole roadmap.
+Resume only when the learner chooses. This step does not block progression or job applications. Official [CTFL v4.0 page](https://istqb.org/certifications/certified-tester-foundation-level-ctfl-v4-0/) provides syllabus (v4.0.1 at review), sample questions and exam information. Study all six chapters, including techniques/learning objectives not covered by practical projects. Use official sample exams, explain missed answers and revisit weak topics. Avoid exam dumps or assistance on a live exam. Standard exam: 40 questions, 26 correct to pass (65%), 60 minutes; verify current rules/provider before booking. Personal readiness target: consistent 80%+ on fresh practice sets, not an official requirement. Confirm fees, provider, identity requirements and any accommodations before payment. Self-study is valid preparation. Register when ready; certification is earned only after passing the official exam. If unsuccessful, review gaps without restarting the whole roadmap.
 
 **Exit checkpoint:** actual exam result recorded privately, and only if passed add the official ISTQB credential to LinkedIn. Continue applications regardless of exam scheduling.
 
@@ -261,7 +261,7 @@ Expand one specialty at a time. Explore the [TAU learning paths](https://testaut
 
 Other retained ideas: ArchiveManager, DocumentIndexer, FolderSync, ReadingJournal, Ledger, MarkdownDesk, PersonalWiki, LogExplorer, TaskScheduler, PackageInspector, StaticSiteGenerator, RuleEngine, WorkflowStudio. All are optional; QualityDesk plus these and the table retain the original 22 ideas and one new project. Build one product at a time; prefer useful, tested releases over many incomplete repos.
 
-## TAU certificates and LinkedIn — repeat after every completed course
+## TAU certificates and optional LinkedIn publication
 
 TAU offers course completion certificates through its course requirements. Verify the actual issued certificate in your account; do not assume that watching videos or completing a checklist earns it. Complete required quizzes and claim/download the credential when available. Record in `qa-portfolio/certifications.md`:
 
