@@ -43,6 +43,7 @@ Updated: 2026-12-19
 - TC-008: PASS (learner-reported; evidence reviewed)
 - TC-009: PASS (learner-reported; evidence reviewed)
 - TC-010: PASS (learner-reported; evidence reviewed)
+- TC-011: PASS (learner-reported; evidence reviewed)
 
 ## Credentials
 
@@ -61,4 +62,4 @@ Local and remote commit hashes matched.
 
 ## Next Action
 
-Design and execute TC-011 — Successful checkout with valid information.
+Continue Step 03 with boundary value analysis and decision table testing.

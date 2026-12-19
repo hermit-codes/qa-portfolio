@@ -350,3 +350,65 @@ page and cannot proceed to the checkout overview.
 Expected behavior is based on conventional
 required-field validation rather than a formal
 requirements specification.
+
+---
+
+## TC-011 — Successful Checkout with Valid Information
+
+| Field | Value |
+|---|---|
+| Test Case ID | TC-011 |
+| Application | Sauce Demo |
+| Feature | End-to-end checkout |
+| Test Type | Positive functional / E2E |
+| Priority | High |
+| Execution Method | Manual |
+| Preconditions | Application accessible; valid account; initially empty cart |
+
+### Test Design
+
+Initial test design proposed independently by
+the learner and refined through AI-assisted
+peer review before execution.
+
+### Test Data
+
+- Username: `standard_user`
+- Password: `secret_sauce`
+- Product: Sauce Labs Backpack
+- First Name: Alex
+- Last Name: Tester
+- Zip/Postal Code: 12345
+
+### Test Steps and Expected Results
+
+| Step | Action | Expected Result |
+|---|---|---|
+| 1 | Log in with valid credentials | Inventory page displayed |
+| 2 | Record backpack price and add product | Product added; cart badge displays 1 |
+| 3 | Open shopping cart | Correct product, quantity and price |
+| 4 | Click Checkout | Checkout information page displayed |
+| 5 | Enter valid checkout information | Input fields accept values |
+| 6 | Click Continue | Checkout overview displayed |
+| 7 | Review order details | Correct product, quantity and price |
+| 8 | Verify price calculations | Subtotal plus tax equals total |
+| 9 | Click Finish | Checkout completion page displayed |
+| 10 | Verify order confirmation | Successful order confirmation displayed |
+| 11 | Verify cart state | Shopping cart is empty |
+
+### Expected Result
+
+The complete checkout workflow succeeds.
+Product details remain consistent, order
+calculations are correct, confirmation is
+displayed, and the shopping cart is cleared.
+
+### Requirement Basis
+
+Expected behavior is based on conventional
+e-commerce functionality rather than a formal
+requirements specification.
+
+Tax-rate correctness is outside the scope
+of this test. Only arithmetic consistency
+is verified.
