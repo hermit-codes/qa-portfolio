@@ -46,6 +46,7 @@ Updated: 2026-12-19
 - TC-011: PASS (learner-reported; evidence reviewed)
 - TC-012: PASS (3/3 boundary scenarios; learner-reported; evidence reviewed)
 - TC-013: PASS (8/8 decision rules; learner-reported; evidence reviewed)
+- SMOKE-001: PASS (4/4 tests; initial duration 5 minutes; evidence discrepancies resolved through targeted verification)
 
 ## Credentials
 
@@ -64,4 +65,4 @@ Local and remote commit hashes matched.
 
 ## Next Action
 
-Continue Step 03 with smoke and regression testing.
+Design and execute REG-001 — Regression test suite.
