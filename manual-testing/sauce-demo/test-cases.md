@@ -266,3 +266,40 @@ The selected product is added successfully.
 The button changes to Remove, the cart badge
 displays one item, and the product name,
 quantity and price match the expected values.
+
+---
+
+## TC-009 — Remove Product from Shopping Cart
+
+| Field | Value |
+|---|---|
+| Test Case ID | TC-009 |
+| Application | Sauce Demo |
+| Feature | Shopping cart |
+| Test Type | Functional |
+| Priority | High |
+| Execution Method | Manual |
+| Preconditions | User authenticated; cart contains only the Sauce Labs Backpack |
+
+### Test Data
+
+- Username: `standard_user`
+- Password: `secret_sauce`
+- Product: Sauce Labs Backpack
+
+### Test Steps
+
+1. Verify that the cart contains one product.
+2. Open the shopping cart.
+3. Click Remove for the Sauce Labs Backpack.
+4. Verify that the product is no longer displayed.
+5. Verify that the cart badge disappears.
+6. Verify that the shopping cart is empty.
+7. Click Continue Shopping.
+8. Verify that the backpack button displays Add to cart.
+
+### Expected Result
+
+The product is successfully removed, the cart
+becomes empty, the cart badge disappears, and
+the inventory button returns to Add to cart.
