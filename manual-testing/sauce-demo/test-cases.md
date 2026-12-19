@@ -412,3 +412,71 @@ requirements specification.
 Tax-rate correctness is outside the scope
 of this test. Only arithmetic consistency
 is verified.
+
+---
+
+## TC-012 — Checkout First Name Boundary Validation
+
+| Field | Value |
+|---|---|
+| Test Case ID | TC-012 |
+| Application | Sauce Demo |
+| Feature | Checkout input validation |
+| Test Type | Positive and negative functional |
+| Test Design Technique | Three-value Boundary Value Analysis |
+| Priority | High |
+| Execution Method | Manual |
+| Preconditions | Authenticated user; cart contains Sauce Labs Backpack |
+
+### Test Design
+
+Boundary inputs and expected outcomes were
+proposed independently by the learner and
+refined through AI-assisted peer review.
+
+### Fixed Test Data
+
+- Username: `standard_user`
+- Password: `secret_sauce`
+- Product: Sauce Labs Backpack
+- Last Name: Tester
+- Zip/Postal Code: 12345
+
+### Boundary Test Matrix
+
+| Scenario | First Name | Length | Expected Result |
+|---|---|---|---|
+| TC-012-A | Empty | 0 | Rejected |
+| TC-012-B | A | 1 | Accepted |
+| TC-012-C | Al | 2 | Accepted |
+
+### Test Steps
+
+1. Log in using valid credentials.
+2. Ensure the cart contains only the backpack.
+3. Open the cart and click Checkout.
+4. Enter the first name for the current scenario.
+5. Enter the fixed last name and postal code.
+6. Click Continue.
+7. Record the resulting page and validation message.
+8. Reset the checkout workflow as needed.
+9. Repeat for the remaining scenarios.
+
+### Expected Results
+
+- Empty input produces a required-field validation
+  error and prevents checkout progression.
+- One-character and two-character inputs permit
+  progression to the checkout overview.
+
+Order completion is outside the scope of this test.
+
+### Requirement Basis
+
+The assumed minimum length of one character
+is based on conventional required-field behavior
+and prior observations from TC-010.
+
+No formal minimum or maximum length specification
+was available. This test investigates the assumed
+lower boundary only.
