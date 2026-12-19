@@ -229,3 +229,40 @@ are denied.
 
 All products are displayed in ascending numerical
 price order, with no missing or duplicated products.
+
+---
+
+## TC-008 — Add Product to Shopping Cart
+
+| Field | Value |
+|---|---|
+| Test Case ID | TC-008 |
+| Application | Sauce Demo |
+| Feature | Shopping cart |
+| Test Type | Functional |
+| Priority | High |
+| Execution Method | Manual |
+| Preconditions | User authenticated; inventory accessible; cart empty |
+
+### Test Data
+
+- Username: `standard_user`
+- Password: `secret_sauce`
+- Product: Sauce Labs Backpack
+
+### Test Steps
+
+1. Locate the Sauce Labs Backpack.
+2. Record its displayed inventory price.
+3. Click Add to cart.
+4. Verify that the button changes to Remove.
+5. Verify that the cart badge displays one item.
+6. Open the shopping cart.
+7. Verify the product name, quantity and price.
+
+### Expected Result
+
+The selected product is added successfully.
+The button changes to Remove, the cart badge
+displays one item, and the product name,
+quantity and price match the expected values.

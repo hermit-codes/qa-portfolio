@@ -1,6 +1,6 @@
 # QA Progress
 
-Updated: 2026-12-17
+Updated: 2026-12-19
 
 ## Completed Activities
 
@@ -40,6 +40,7 @@ Updated: 2026-12-17
 - TC-005: PASS (learner-reported; documentation verified)
 - TC-006: PASS (learner-reported; documentation verified)
 - TC-007: PASS (learner-reported; numerical evidence reviewed)
+- TC-008: PASS (learner-reported; evidence reviewed)
 
 ## Credentials
 
@@ -58,4 +59,4 @@ Local and remote commit hashes matched.
 
 ## Next Action
 
-Design and execute TC-008 — Add product to shopping cart.
+Design and execute TC-009 — Remove product from shopping cart.
