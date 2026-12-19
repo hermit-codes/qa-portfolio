@@ -42,6 +42,7 @@ Updated: 2026-12-19
 - TC-007: PASS (learner-reported; numerical evidence reviewed)
 - TC-008: PASS (learner-reported; evidence reviewed)
 - TC-009: PASS (learner-reported; evidence reviewed)
+- TC-010: PASS (learner-reported; evidence reviewed)
 
 ## Credentials
 
@@ -60,4 +61,4 @@ Local and remote commit hashes matched.
 
 ## Next Action
 
-Design and execute TC-010 — Checkout required-field validation.
+Design and execute TC-011 — Successful checkout with valid information.

@@ -303,3 +303,50 @@ quantity and price match the expected values.
 The product is successfully removed, the cart
 becomes empty, the cart badge disappears, and
 the inventory button returns to Add to cart.
+
+---
+
+## TC-010 — Checkout Required-Field Validation
+
+| Field | Value |
+|---|---|
+| Test Case ID | TC-010 |
+| Application | Sauce Demo |
+| Feature | Checkout |
+| Test Type | Negative functional |
+| Test Design Technique | Equivalence partitioning |
+| Priority | High |
+| Execution Method | Manual |
+| Preconditions | User authenticated; cart contains only the Sauce Labs Backpack |
+
+### Test Data
+
+- Username: `standard_user`
+- Password: `secret_sauce`
+- First Name: Empty
+- Last Name: Tester
+- Zip/Postal Code: 12345
+
+### Test Steps
+
+1. Open the shopping cart.
+2. Click Checkout.
+3. Leave First Name empty.
+4. Enter Tester in Last Name.
+5. Enter 12345 in Zip/Postal Code.
+6. Click Continue.
+7. Observe the validation message.
+8. Verify that checkout progression is prevented.
+
+### Expected Result
+
+The application displays a validation error
+indicating that the first name is required.
+The user remains on the checkout information
+page and cannot proceed to the checkout overview.
+
+### Requirement Basis
+
+Expected behavior is based on conventional
+required-field validation rather than a formal
+requirements specification.
