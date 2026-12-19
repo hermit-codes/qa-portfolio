@@ -45,6 +45,7 @@ Updated: 2026-12-19
 - TC-010: PASS (learner-reported; evidence reviewed)
 - TC-011: PASS (learner-reported; evidence reviewed)
 - TC-012: PASS (3/3 boundary scenarios; learner-reported; evidence reviewed)
+- TC-013: PASS (8/8 decision rules; learner-reported; evidence reviewed)
 
 ## Credentials
 
@@ -63,4 +64,4 @@ Local and remote commit hashes matched.
 
 ## Next Action
 
-Design and execute TC-013 — Checkout decision table testing.
+Continue Step 03 with smoke and regression testing.

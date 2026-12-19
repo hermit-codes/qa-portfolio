@@ -480,3 +480,92 @@ and prior observations from TC-010.
 No formal minimum or maximum length specification
 was available. This test investigates the assumed
 lower boundary only.
+
+---
+
+## TC-013 — Checkout Decision Table Testing
+
+| Field | Value |
+|---|---|
+| Test Case ID | TC-013 |
+| Application | Sauce Demo |
+| Feature | Checkout input validation |
+| Test Type | Positive and negative functional |
+| Test Design Technique | Decision table testing |
+| Priority | High |
+| Execution Method | Manual |
+| Preconditions | Authenticated user; cart contains Sauce Labs Backpack |
+
+### Test Design
+
+The learner independently determined the expected
+acceptance and rejection outcomes for all eight
+condition combinations. Validation expectations
+were refined through AI-assisted peer review.
+
+### Test Data
+
+- Username: `standard_user`
+- Password: `secret_sauce`
+- Product: Sauce Labs Backpack
+- First Name: Alex
+- Last Name: Tester
+- Zip/Postal Code: 12345
+
+### Decision Table
+
+Present fields use the specified test data.
+Absent fields are left empty.
+
+| Condition / Action | R1 | R2 | R3 | R4 | R5 | R6 | R7 | R8 |
+|---|---|---|---|---|---|---|---|---|
+| First name present | Yes | Yes | Yes | Yes | No | No | No | No |
+| Last name present | Yes | Yes | No | No | Yes | Yes | No | No |
+| Postal code present | Yes | No | Yes | No | Yes | No | Yes | No |
+| Accept checkout | Yes | No | No | No | No | No | No | No |
+| Reject checkout | No | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+
+### Expected Validation
+
+| Rule | Expected Behavior |
+|---|---|
+| R1 | Proceed to checkout overview without error |
+| R2 | Reject; postal code required |
+| R3 | Reject; last name required |
+| R4 | Reject; required-field validation |
+| R5 | Reject; first name required |
+| R6 | Reject; required-field validation |
+| R7 | Reject; required-field validation |
+| R8 | Reject; required-field validation |
+
+Validation message precedence for combinations
+with multiple missing fields is unspecified.
+
+### Test Steps
+
+1. Log in using valid credentials.
+2. Ensure the cart contains only the backpack.
+3. Open the cart and click Checkout.
+4. Populate or clear fields according to the rule.
+5. Click Continue.
+6. Record navigation and validation behavior.
+7. Compare actual and expected results.
+8. Reset the checkout form.
+9. Repeat for all remaining rules.
+
+Order completion is outside the scope of this test.
+
+### Requirement Basis
+
+The working requirement assumes all three
+checkout information fields are mandatory.
+
+No formal requirements specification was
+available. Validation precedence and visual
+error indicators are supplementary observations,
+not independently established requirements.
+
+### Coverage
+
+Three binary conditions produce eight possible
+combinations. The decision table covers all eight.
