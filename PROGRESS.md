@@ -1,6 +1,6 @@
 # QA Progress
 
-Updated: 2026-12-19
+Updated: 2026-12-20
 
 ## Completed Activities
 
@@ -47,6 +47,7 @@ Updated: 2026-12-19
 - TC-012: PASS (3/3 boundary scenarios; learner-reported; evidence reviewed)
 - TC-013: PASS (8/8 decision rules; learner-reported; evidence reviewed)
 - SMOKE-001: PASS (4/4 tests; initial duration 5 minutes; evidence discrepancies resolved through targeted verification)
+- REG-001: PASS (13/13 scenarios; initial duration 5 minutes; simulated regression exercise; evidence reviewed)
 
 ## Credentials
 
@@ -65,4 +66,4 @@ Local and remote commit hashes matched.
 
 ## Next Action
 
-Design and execute REG-001 — Regression test suite.
+Design and execute EXP-001 — Risk-based exploratory testing.
