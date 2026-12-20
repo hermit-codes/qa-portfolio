@@ -48,6 +48,7 @@ Updated: 2026-12-20
 - TC-013: PASS (8/8 decision rules; learner-reported; evidence reviewed)
 - SMOKE-001: PASS (4/4 tests; initial duration 5 minutes; evidence discrepancies resolved through targeted verification)
 - REG-001: PASS (13/13 scenarios; initial duration 5 minutes; simulated regression exercise; evidence reviewed)
+- EXP-001: Completed (1 exploratory session; 2 usability concerns; 1 coverage limitation; 0 confirmed defects)
 
 ## Credentials
 
@@ -66,4 +67,4 @@ Local and remote commit hashes matched.
 
 ## Next Action
 
-Design and execute EXP-001 — Risk-based exploratory testing.
+Begin Step 03 testing of a second practice application.
