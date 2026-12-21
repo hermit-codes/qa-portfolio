@@ -1,6 +1,6 @@
 # QA Progress
 
-Updated: 2026-12-20
+Updated: 2026-12-21
 
 ## Completed Activities
 
@@ -16,7 +16,13 @@ Updated: 2026-12-20
 - [x] 02.1 — TAU foundation course completed
 - [x] 02.3 — Authentication suite and summary published
 - [x] Step 02 completed under revised requirements
-- [ ] 03 — Practical test design and defect reporting
+- [x] 03.1 — Practical requirements analysis and test design
+- [x] 03.2 — Extended functional and exploratory testing
+- [x] 03.3 — Defect reporting and technical investigation
+- [x] 03.4 — Test summary and preliminary job requirements review
+- [x] Step 03 knowledge assessment and retention checks completed
+- [x] Step 03 completed
+- [ ] 04 — QA automation environment and Python for testing
 
 ## Verified Environment
 
@@ -29,7 +35,7 @@ Updated: 2026-12-20
 
 ## Current Activity
 
-03 — Test design, exploratory testing and defect reporting.
+04.1 — Read-only QA automation environment audit.
 
 ## Test Execution Status
 
@@ -51,6 +57,29 @@ Updated: 2026-12-20
 - EXP-001: Completed (1 exploratory session; 2 usability concerns; 1 coverage limitation; 0 confirmed defects)
 - DEF-001: Verified training defect (3/3 refresh reproductions; HTTP 404 diagnostic evidence; severity Low; proposed priority Low)
 
+## Step 03 Completion Summary
+
+- 13 unique reusable test cases
+- 22 unique test scenarios
+- 39/39 planned scenario executions passed, including reruns
+- 2 reusable test suites
+- 2 practice applications tested
+- 1 completed exploratory testing session
+- 2 usability concerns and 1 coverage limitation
+- 1 intentional training defect documented
+- 12 assessment questions completed with guided reinforcement
+- Preliminary junior QA job requirements reviewed
+- Foundational readiness for Python-based test automation established
+
+Results are learner-reported and peer-reviewed.
+Assessment exercises are excluded from execution totals.
+
+Continue developing independent test design, requirements analysis,
+expected-result accuracy, coverage analysis, defect classification
+and technical investigation during subsequent practical work.
+
+Summary: [Step 03 test summary](manual-testing/step-03-test-summary.md)
+
 ## Credentials
 
 - TAU foundation course: completed; certificate earned 2026-12-17; recorded in certifications.md
@@ -66,7 +95,23 @@ public visibility, and MIT licensing.
 Verified portfolio publication: commit `fbfe592`.
 Local and remote commit hashes matched.
 
+## Latest Verified Publication
+
+Commit `96ac4be` — test: document broken image defect DEF-001.
+
+Step 03 closure documentation prepared for review and publication.
+
 ## Next Action
 
-Review and publish DEF-001 documentation.
-Then conduct the Step 03 completion review.
+04.1 — Audit the existing QA automation environment.
+
+- Inspect Python, pip and virtual environment support.
+- Inspect installed browsers and VS Code profiles/extensions.
+- Verify existing repositories and development tools.
+- Preserve system Python and existing configurations.
+- Establish the dedicated QA & Test Automation VS Code profile
+  after reviewing the audit.
+
+Then begin the TAU Python Programming course.
+
+ISTQB remains deferred by learner choice.

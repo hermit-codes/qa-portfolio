@@ -3,7 +3,7 @@
 **Career targets:** Junior QA Analyst, Software Tester, Junior Selenium QA Test Engineer, Junior QA Automation Engineer\
 **Primary stack:** Python, Selenium WebDriver 4, pytest, Postman, SQL, Git, GitHub Actions\
 **Learning method:** Test Automation University (TAU), practical QA, AI-assisted development\
-**Status as of 2026-12-17:** Steps 01–02 completed under revised requirements; Step 03 current; TC-007 passed.\
+**Status as of 2026-12-21:** Steps 01–03 completed under revised requirements; Step 04 current.\
 **GitHub:** `hermit-codes` | **Local workspace:** `~/projects` (verify before use)
 
 ## How to use this roadmap
@@ -18,8 +18,8 @@ For each step: explain the immediate objective, give one practical action, revie
 
 - [x] 01 — Establish the QA portfolio and preserve TC-001
 - [x] 02 — Manual authentication testing and TAU foundations
-- [ ] 03 — Test design, exploratory testing and defect reporting (current)
-- [ ] 04 — QA automation environment and Python for testing
+- [x] 03 — Test design, exploratory testing and defect reporting
+- [ ] 04 — QA automation environment and Python for testing (current)
 - [ ] 05 — pytest fundamentals
 - [ ] 06 — Selenium browser automation
 - [ ] 07 — Publish a maintainable Selenium automation framework
