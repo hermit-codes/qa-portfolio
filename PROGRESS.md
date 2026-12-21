@@ -49,6 +49,7 @@ Updated: 2026-12-20
 - SMOKE-001: PASS (4/4 tests; initial duration 5 minutes; evidence discrepancies resolved through targeted verification)
 - REG-001: PASS (13/13 scenarios; initial duration 5 minutes; simulated regression exercise; evidence reviewed)
 - EXP-001: Completed (1 exploratory session; 2 usability concerns; 1 coverage limitation; 0 confirmed defects)
+- DEF-001: Verified training defect (3/3 refresh reproductions; HTTP 404 diagnostic evidence; severity Low; proposed priority Low)
 
 ## Credentials
 
@@ -67,4 +68,5 @@ Local and remote commit hashes matched.
 
 ## Next Action
 
-Begin Step 03 testing of a second practice application.
+Review and publish DEF-001 documentation.
+Then conduct the Step 03 completion review.
