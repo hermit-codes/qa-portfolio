@@ -1,6 +1,6 @@
 # QA Progress
 
-Updated: 2026-12-21
+Updated: 2026-12-28
 
 ## Completed Activities
 
@@ -22,20 +22,34 @@ Updated: 2026-12-21
 - [x] 03.4 — Test summary and preliminary job requirements review
 - [x] Step 03 knowledge assessment and retention checks completed
 - [x] Step 03 completed
-- [ ] 04 — QA automation environment and Python for testing
+- [x] 04.1 — JS/TS environment verified
+- [ ] 04 — JS/TS environment and JavaScript for testing
 
 ## Verified Environment
 
-- Git: 2.53.0
-- GitHub CLI: 2.107.0
-- VS Code: 1.150.0 (x64)
-- GitHub account: hermit-codes
-- Git protocol: SSH
-- Default branch: main
+- Windows 11 (learner-reported)
+- Node.js: 26.15.1; npm/npx: 11.21.3 (reported terminal output)
+- Node.js installed via MSI at `C:/Program Files/nodejs`
+- Git: 2.56.1.windows.2; Git Bash: 5.3.20
+- VS Code: 1.151.1 (x64)
+- Profile: QA & Test Automation - JS/TS
+- Extensions verified: ESLint, Prettier, Playwright Test, GitLens, EditorConfig, Error Lens, Material Icon Theme, YAML, Code Spell Checker
+- Profile settings: no warnings reported; Git Bash integrated terminal verified after restart
+- GitHub account: hermit-codes; SSH; main
+- Workspace: `~/Desktop/qa-portfolio`
+- Project dependencies and extension functionality not yet tested; no global npm packages required
 
 ## Current Activity
 
-04.1 — Read-only QA automation environment audit.
+04.2 — TAU Introduction to JavaScript (next; not yet started).
+
+## Curriculum Transition
+
+- Python environment and coursework retained; TAU Python Programming completed as learner-reported, certificate review pending.
+- Python assertion practice: quantity 11 initially returned True against expected False; corrected implementation returned False and assertion passed. Full range regression not executed.
+- TAU pytest discontinued by learner choice; no completion claimed.
+- JavaScript/TypeScript primary stack approved; Playwright replaces mandatory Selenium progression.
+- Windows 11 repository recovery verified; initial integrated terminal Node PATH failure resolved after restart. Exact root cause not independently established.
 
 ## Test Execution Status
 
@@ -83,6 +97,7 @@ Summary: [Step 03 test summary](manual-testing/step-03-test-summary.md)
 ## Credentials
 
 - TAU foundation course: completed; certificate earned 2026-12-17; recorded in certifications.md
+- TAU Python Programming: course completion reported; certificate not yet reviewed
 - ISTQB CTFL: deferred by learner choice; not certified
 - LinkedIn credential publication: deferred
 
@@ -97,21 +112,11 @@ Local and remote commit hashes matched.
 
 ## Latest Verified Publication
 
-Commit `96ac4be` — test: document broken image defect DEF-001.
-
-Step 03 closure documentation prepared for review and publication.
+Commit `85384b8` — docs: complete manual QA phase and establish Python checkpoint.
+Local HEAD and remote-tracking branch matched in the latest audit. Curriculum transition documentation prepared; publication pending verification.
 
 ## Next Action
 
-04.1 — Audit the existing QA automation environment.
-
-- Inspect Python, pip and virtual environment support.
-- Inspect installed browsers and VS Code profiles/extensions.
-- Verify existing repositories and development tools.
-- Preserve system Python and existing configurations.
-- Establish the dedicated QA & Test Automation VS Code profile
-  after reviewing the audit.
-
-Then begin the TAU Python Programming course.
+04.2 — Begin TAU Introduction to JavaScript from the JavaScript Web UI path. Treat it as a refresher and report completion and actual certificate status. Then proceed to practical JavaScript testing and Step 05.
 
 ISTQB remains deferred by learner choice.
