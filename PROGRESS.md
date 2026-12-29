@@ -23,10 +23,10 @@ Updated: 2026-12-29
 - [x] Step 03 knowledge assessment and retention checks completed
 - [x] Step 03 completed
 - [x] 04.1 — JS/TS environment verified
-- [x] 04.2 — TAU Introduction to JavaScript (completion reported; certificate review pending)
+- [x] 04.2 — TAU Introduction to JavaScript (completed; certificate reviewed)
 - [x] 04.3 — JS/TS practical testing and quality gates
-- [ ] 04.4 — Professional GitHub profile
-- [ ] 04 — JS/TS environment, JavaScript for testing and profile setup
+- [x] 04.4 — Professional GitHub profile
+- [x] 04 — JS/TS environment, JavaScript for testing and profile setup
 
 ## Verified Environment
 
@@ -44,11 +44,11 @@ Updated: 2026-12-29
 
 ## Current Activity
 
-04.4 — Audit and establish professional GitHub profile; documentation publication pending.
+05.1 — TAU Automating in the Browser Using JavaScript (next; not yet started).
 
 ## Curriculum Transition
 
-- Python environment and coursework retained; TAU Python Programming completed as learner-reported, certificate review pending.
+- Python environment and coursework retained; TAU Python Programming completed; certificate reviewed.
 - Python assertion practice: quantity 11 initially returned True against expected False; corrected implementation returned False and assertion passed. Full range regression not executed.
 - TAU pytest discontinued by learner choice; no completion claimed.
 - JavaScript/TypeScript primary stack approved; Playwright replaces mandatory Selenium progression.
@@ -105,11 +105,18 @@ Summary: [Step 03 test summary](manual-testing/step-03-test-summary.md)
 - Source reviewed; independent execution and clean-install verification not performed.
 - [Practical test summary](automation-fundamentals/step-04-test-summary.md)
 
+## Professional GitHub Profile
+
+- [Public profile](https://github.com/hermit-codes) published; all 16 badges rendered and QA portfolio pinned.
+- 12/12 acceptance checks passed based on reviewed screenshots and learner-reported hyperlink checks.
+- Local and remote main matched at `4baf8eb5253fa1ff87b2ca206029c5b7ac478748`; clean working tree.
+- [Profile acceptance evidence](automation-fundamentals/step-04-test-summary.md#professional-github-profile-acceptance).
+
 ## Credentials
 
-- TAU foundation course: completed; certificate earned 2026-12-17; recorded in certifications.md
-- TAU Introduction to JavaScript: completion reported 2026-12-29; [certificate URL supplied](https://testautomationu.applitools.com/certificate/?id=01ab9e82); review pending
-- TAU Python Programming: course completion reported; certificate not yet reviewed
+- TAU foundation course: completed; certificate earned 2026-12-17; recorded in certifications.md; [certificate URL supplied](https://testautomationu.applitools.com/certificate/?id=7ea9c6cb)
+- TAU Introduction to JavaScript: completed (reported 2026-12-29); [certificate URL supplied](https://testautomationu.applitools.com/certificate/?id=01ab9e82); certificate reviewed
+- TAU Python Programming: completed; [certificate URL supplied](https://testautomationu.applitools.com/certificate/?id=106c1c8c); certificate reviewed
 - ISTQB CTFL: deferred by learner choice; not certified
 - LinkedIn credential publication: deferred
 
@@ -124,11 +131,11 @@ Local and remote commit hashes matched.
 
 ## Latest Verified Publication
 
-Commit `cc80a81` — docs: transition QA curriculum to JavaScript and TypeScript.
-Local HEAD and remote main matched (`cc80a81e48b128dc6fcb59e604404ff8f0204632`). Step 04 documentation publication pending.
+Portfolio commit `b45a693` — docs: record JS/TS testing milestones and profile roadmap.
+Local HEAD and remote main matched (`b45a69329aaa6636c6e611dc8c09197b47100ba8`). Profile publication verified separately above. Final closure documentation publication pending.
 
 ## Next Action
 
-Review and publish Step 04 documentation, then audit `hermit-codes/hermit-codes` for Step 04.4. After profile publication, begin TAU Automating in the Browser Using JavaScript (Step 05). Certificate review remains pending.
+Publish final Step 04 documentation, then begin TAU Automating in the Browser Using JavaScript (05.1). Report actual course completion and credential status. All three TAU certificates reviewed from dashboard screenshot evidence; live URL verification remains separate.
 
 ISTQB remains deferred by learner choice.

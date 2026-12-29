@@ -3,7 +3,7 @@
 **Career targets:** Junior QA Analyst, Software Tester, Junior Playwright QA Test Engineer, Junior QA Automation Engineer\
 **Primary stack:** JavaScript, TypeScript, Playwright Test, Mocha, Chai, Postman, SQL, Git, GitHub Actions\
 **Learning method:** Test Automation University (TAU), practical QA, AI-assisted development\
-**Status as of 2026-12-29:** Steps 01–03 and 04.1–04.3 completed; Step 04.4 pending; JavaScript certificate review pending.\
+**Status as of 2026-12-29:** Steps 01–04 completed; Step 05.1 next; all three TAU certificates reviewed.\
 **GitHub:** `hermit-codes` | **Local workspace:** `~/Desktop` (Windows 11, Git Bash)
 
 ## How to use this roadmap
@@ -16,14 +16,14 @@ For each step: explain the immediate objective, give one practical action, revie
 
 ## Curriculum transition — 2026-12-28
 
-Learner approved JavaScript/TypeScript as the primary stack based on prior frontend hobby development. Python course completion is learner-reported; certificate review pending. pytest study discontinued, not completed. Selenium is no longer mandatory. Steps 01–03 and their evidence remain unchanged. ISTQB remains deferred. Additional tools and paid services require review before adoption.
+Learner approved JavaScript/TypeScript as the primary stack based on prior frontend hobby development. Python course completed; certificate reviewed. pytest study discontinued, not completed. Selenium is no longer mandatory. Steps 01–03 and their evidence remain unchanged. ISTQB remains deferred. Additional tools and paid services require review before adoption.
 
 ## Progress checklist
 
 - [x] 01 — Establish the QA portfolio and preserve TC-001
 - [x] 02 — Manual authentication testing and TAU foundations
 - [x] 03 — Test design, exploratory testing and defect reporting
-- [ ] 04 — JS/TS environment, JavaScript for testing and profile setup (04.4 pending)
+- [x] 04 — JS/TS environment, JavaScript for testing and profile setup
 - [ ] 05 — Browser JavaScript, Mocha and Chai
 - [ ] 06 — Web element locators and Playwright automation
 - [ ] 07 — Publish a maintainable Playwright/TypeScript automation framework
@@ -149,9 +149,9 @@ Next activity after Step 01: TC-002 using `standard_user` and `wrong_password`; 
 
 **04.3** Create a small local JavaScript practice workspace when needed. Establish package.json, package-lock.json, .gitignore and reproducible instructions when dependencies are introduced. Use ESLint and Prettier project configuration when appropriate.
 
-**04.4 — Professional GitHub profile.** Audit `hermit-codes/hermit-codes` before creating or editing the public profile repository. Publish a concise README linking verified portfolio work and accurately labeled credentials. Add Shields.io technology badges only after practical evidence supports foundational proficiency; badges are not certifications. Update skills, credentials and pinned projects at meaningful milestones. Keep private information out of public repositories.
+**04.4 — Professional GitHub profile (completed).** Audit `hermit-codes/hermit-codes` before creating or editing the public profile repository. Publish a concise README linking verified portfolio work and accurately labeled credentials. Add Shields.io technology badges only after practical evidence supports foundational proficiency; badges are not certifications. Update skills, credentials and pinned projects at meaningful milestones. Keep private information out of public repositories.
 
-**Exit checkpoint:** verified environment, reported course completion with certificate review status recorded, ability to read, adapt and execute small JS/TS testing scripts, and verified profile publication. Continue to Step 05 after profile setup; unresolved certificate review remains explicitly tracked.
+**Exit checkpoint:** verified environment, course completion with certificate review status recorded, ability to read, adapt and execute small JS/TS testing scripts, and verified profile publication. Continue to Step 05 after profile setup; all three TAU certificates have been reviewed.
 
 ## 05 — Browser JavaScript, Mocha and Chai
 

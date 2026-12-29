@@ -16,7 +16,7 @@ certificates and professional qualifications.
 | Status | Completed — certificate reviewed |
 | Chapters | 7 |
 | Course Duration | 47 minutes |
-| Public Verification URL | Not recorded |
+| Public Verification URL | [Learner-supplied certificate](https://testautomationu.applitools.com/certificate/?id=7ea9c6cb) |
 | LinkedIn | Deferred |
 
 **Related Practical Work:**
@@ -32,11 +32,25 @@ https://testautomationu.applitools.com/setting-a-foundation-for-successful-test-
 
 | Field | Value |
 |---|---|
-| Issuer | Test Automation University (Applitools), reported |
-| Credential Type | Course Completion Certificate, reported |
+| Instructor | Mark Thompson |
+| Issuer | Test Automation University (Applitools) |
+| Credential Type | Course Completion Certificate |
 | Completion reported | 2026-12-29 |
-| Status | Completion reported; certificate review pending |
+| Status | Completed — certificate reviewed |
 | Public Verification URL | [Learner-supplied certificate](https://testautomationu.applitools.com/certificate/?id=01ab9e82) |
 | LinkedIn | Deferred |
 
 Related work: [JavaScript and TypeScript practical testing](automation-fundamentals/step-04-test-summary.md).
+
+### Python Programming
+
+| Field | Value |
+|---|---|
+| Instructor | Jess Ingrassellino |
+| Issuer | Test Automation University (Applitools) |
+| Credential Type | Course Completion Certificate |
+| Status | Completed — certificate reviewed |
+| Public Verification URL | [Learner-supplied certificate](https://testautomationu.applitools.com/certificate/?id=106c1c8c) |
+| LinkedIn | Deferred |
+
+All three certificates reviewed from the learner-supplied TAU dashboard screenshot on 2026-12-29. Certificate URLs are learner-supplied; live verification has not been independently confirmed.

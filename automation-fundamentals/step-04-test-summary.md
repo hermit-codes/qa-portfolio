@@ -65,3 +65,24 @@ All 7 typescript assertions passed.
 ```
 
 Final status: PASS for the tested scope. Evidence consists of learner terminal output and reviewed source/configuration; no independent rerun. Coverage is limited to seven inputs, not exhaustive validation. This exercise demonstrates foundational JS/TS testing, not advanced proficiency.
+
+## Professional GitHub profile acceptance
+
+Date: 2026-12-29. Target: [hermit-codes](https://github.com/hermit-codes).
+
+| ID | Check | Result |
+|---|---|---|
+| PROF-001 | README displayed | PASS |
+| PROF-002 | Introduction rendered | PASS |
+| PROF-003 | Eight QA badges rendered | PASS |
+| PROF-004 | Four language/runtime badges rendered | PASS |
+| PROF-005 | Four development tool badges rendered | PASS |
+| PROF-006 | Featured project displayed | PASS |
+| PROF-007 | Metrics table rendered | PASS |
+| PROF-008 | Portfolio hyperlinks displayed | PASS |
+| PROF-009 | Professional development section rendered | PASS |
+| PROF-010 | Learning roadmap rendered | PASS |
+| PROF-011 | Six hyperlink destinations (learner-reported) | PASS |
+| PROF-012 | QA portfolio pinned | PASS |
+
+12/12 checks passed; no defects identified in the defined scope. Evidence: reviewed screenshots, learner-reported hyperlink results and terminal output. No independent browser execution or cross-browser testing. Profile commit `4baf8eb5253fa1ff87b2ca206029c5b7ac478748` matched remote main; working tree clean. These checks are separate from JS/TS assertion totals. Subsequent certificate link additions require separate verification.
