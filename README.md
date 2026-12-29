@@ -1,35 +1,29 @@
 # QA & Test Automation Portfolio
 
-A professional portfolio demonstrating practical software
-quality assurance and test automation skills.
+A practical software quality assurance portfolio covering manual testing, test design, defect investigation and progressively developed test automation.
 
-## Objectives
+## Demonstrated work
 
-- Manual functional and exploratory testing
-- Test design, execution, and defect reporting
-- Browser automation with Python, Selenium, and pytest
-- API testing and database validation
-- Continuous integration and quality engineering
+- [Manual QA summary](manual-testing/step-03-test-summary.md) — functional, exploratory, smoke and regression testing.
+- [Sauce Demo test cases](manual-testing/sauce-demo/test-cases.md) and [authentication summary](manual-testing/sauce-demo/test-summary.md).
+- [Training defect report](manual-testing/the-internet/defects/DEF-001-broken-images.md) — broken images and HTTP diagnostics.
+- [JavaScript and TypeScript testing](automation-fundamentals/step-04-test-summary.md) — assertions, failure investigation, strict type checking and regression testing.
 
-## Portfolio
+## Technical direction
 
-This portfolio is under active development.
+Current practical tools: JavaScript, TypeScript, Node.js, npm, Git and GitHub.
 
-## Practice Environments
-
-Testing is performed against authorized demonstration
-applications and locally developed software.
+Planned progression: Playwright Test, Mocha, Chai, Postman, SQL, GitHub Actions and Docker. Planned tools are not claims of proficiency.
 
 ## Methodology
 
-Test results reflect actual execution and observed behavior.
-AI-assisted development is used to support learning,
-implementation, documentation, and technical review.
+Testing uses authorized demonstration applications and local software. Results reflect learner-reported execution and reviewed evidence. AI assists learning, implementation, documentation and technical review. Intentional training defects are distinguished from unexpected defects.
 
-## Project Documentation
+## Project documentation
 
 - [Roadmap](ROADMAP.md)
 - [Progress](PROGRESS.md)
+- [Professional credentials](certifications.md)
 
 ## License
 

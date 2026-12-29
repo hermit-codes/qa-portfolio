@@ -3,7 +3,7 @@
 **Career targets:** Junior QA Analyst, Software Tester, Junior Playwright QA Test Engineer, Junior QA Automation Engineer\
 **Primary stack:** JavaScript, TypeScript, Playwright Test, Mocha, Chai, Postman, SQL, Git, GitHub Actions\
 **Learning method:** Test Automation University (TAU), practical QA, AI-assisted development\
-**Status as of 2026-12-28:** Steps 01–03 completed under revised requirements; Step 04 current.\
+**Status as of 2026-12-29:** Steps 01–03 and 04.1–04.3 completed; Step 04.4 pending; JavaScript certificate review pending.\
 **GitHub:** `hermit-codes` | **Local workspace:** `~/Desktop` (Windows 11, Git Bash)
 
 ## How to use this roadmap
@@ -23,7 +23,7 @@ Learner approved JavaScript/TypeScript as the primary stack based on prior front
 - [x] 01 — Establish the QA portfolio and preserve TC-001
 - [x] 02 — Manual authentication testing and TAU foundations
 - [x] 03 — Test design, exploratory testing and defect reporting
-- [ ] 04 — JS/TS environment and JavaScript for testing (current)
+- [ ] 04 — JS/TS environment, JavaScript for testing and profile setup (04.4 pending)
 - [ ] 05 — Browser JavaScript, Mocha and Chai
 - [ ] 06 — Web element locators and Playwright automation
 - [ ] 07 — Publish a maintainable Playwright/TypeScript automation framework
@@ -149,7 +149,9 @@ Next activity after Step 01: TC-002 using `standard_user` and `wrong_password`; 
 
 **04.3** Create a small local JavaScript practice workspace when needed. Establish package.json, package-lock.json, .gitignore and reproducible instructions when dependencies are introduced. Use ESLint and Prettier project configuration when appropriate.
 
-**Exit checkpoint:** verified environment, course completion and ability to read, adapt and execute small JavaScript testing scripts.
+**04.4 — Professional GitHub profile.** Audit `hermit-codes/hermit-codes` before creating or editing the public profile repository. Publish a concise README linking verified portfolio work and accurately labeled credentials. Add Shields.io technology badges only after practical evidence supports foundational proficiency; badges are not certifications. Update skills, credentials and pinned projects at meaningful milestones. Keep private information out of public repositories.
+
+**Exit checkpoint:** verified environment, reported course completion with certificate review status recorded, ability to read, adapt and execute small JS/TS testing scripts, and verified profile publication. Continue to Step 05 after profile setup; unresolved certificate review remains explicitly tracked.
 
 ## 05 — Browser JavaScript, Mocha and Chai
 

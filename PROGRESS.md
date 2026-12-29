@@ -1,6 +1,6 @@
 # QA Progress
 
-Updated: 2026-12-28
+Updated: 2026-12-29
 
 ## Completed Activities
 
@@ -23,7 +23,10 @@ Updated: 2026-12-28
 - [x] Step 03 knowledge assessment and retention checks completed
 - [x] Step 03 completed
 - [x] 04.1 — JS/TS environment verified
-- [ ] 04 — JS/TS environment and JavaScript for testing
+- [x] 04.2 — TAU Introduction to JavaScript (completion reported; certificate review pending)
+- [x] 04.3 — JS/TS practical testing and quality gates
+- [ ] 04.4 — Professional GitHub profile
+- [ ] 04 — JS/TS environment, JavaScript for testing and profile setup
 
 ## Verified Environment
 
@@ -37,11 +40,11 @@ Updated: 2026-12-28
 - Profile settings: no warnings reported; Git Bash integrated terminal verified after restart
 - GitHub account: hermit-codes; SSH; main
 - Workspace: `~/Desktop/qa-portfolio`
-- Project dependencies and extension functionality not yet tested; no global npm packages required
+- Local practice dependencies verified: TypeScript 7.1.2 and @types/node 26.6.12; extension functionality not comprehensively tested; no global npm packages required
 
 ## Current Activity
 
-04.2 — TAU Introduction to JavaScript (next; not yet started).
+04.4 — Audit and establish professional GitHub profile; documentation publication pending.
 
 ## Curriculum Transition
 
@@ -94,9 +97,18 @@ and technical investigation during subsequent practical work.
 
 Summary: [Step 03 test summary](manual-testing/step-03-test-summary.md)
 
+## Step 04 Practical Summary
+
+- Seven unique quantity validation scenarios; 56 planned assertion executions across six cycles: 45 passed, 1 intentional failure, 10 not executed.
+- CommonJS/ES module configuration regression resolved; final `npm test` passed strict static checking and 14/14 runtime assertions, exit code 0.
+- Local workspace: `~/Desktop/qa-js-ts-practice`; project-local dependencies, lockfile, strict tsconfig and npm scripts verified through learner terminal output.
+- Source reviewed; independent execution and clean-install verification not performed.
+- [Practical test summary](automation-fundamentals/step-04-test-summary.md)
+
 ## Credentials
 
 - TAU foundation course: completed; certificate earned 2026-12-17; recorded in certifications.md
+- TAU Introduction to JavaScript: completion reported 2026-12-29; [certificate URL supplied](https://testautomationu.applitools.com/certificate/?id=01ab9e82); review pending
 - TAU Python Programming: course completion reported; certificate not yet reviewed
 - ISTQB CTFL: deferred by learner choice; not certified
 - LinkedIn credential publication: deferred
@@ -112,11 +124,11 @@ Local and remote commit hashes matched.
 
 ## Latest Verified Publication
 
-Commit `85384b8` — docs: complete manual QA phase and establish Python checkpoint.
-Local HEAD and remote-tracking branch matched in the latest audit. Curriculum transition documentation prepared; publication pending verification.
+Commit `cc80a81` — docs: transition QA curriculum to JavaScript and TypeScript.
+Local HEAD and remote main matched (`cc80a81e48b128dc6fcb59e604404ff8f0204632`). Step 04 documentation publication pending.
 
 ## Next Action
 
-04.2 — Begin TAU Introduction to JavaScript from the JavaScript Web UI path. Treat it as a refresher and report completion and actual certificate status. Then proceed to practical JavaScript testing and Step 05.
+Review and publish Step 04 documentation, then audit `hermit-codes/hermit-codes` for Step 04.4. After profile publication, begin TAU Automating in the Browser Using JavaScript (Step 05). Certificate review remains pending.
 
 ISTQB remains deferred by learner choice.

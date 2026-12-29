@@ -27,3 +27,16 @@ certificates and professional qualifications.
 **Course:**
 
 https://testautomationu.applitools.com/setting-a-foundation-for-successful-test-automation/
+
+### Introduction to JavaScript
+
+| Field | Value |
+|---|---|
+| Issuer | Test Automation University (Applitools), reported |
+| Credential Type | Course Completion Certificate, reported |
+| Completion reported | 2026-12-29 |
+| Status | Completion reported; certificate review pending |
+| Public Verification URL | [Learner-supplied certificate](https://testautomationu.applitools.com/certificate/?id=01ab9e82) |
+| LinkedIn | Deferred |
+
+Related work: [JavaScript and TypeScript practical testing](automation-fundamentals/step-04-test-summary.md).
